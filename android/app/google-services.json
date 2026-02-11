@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "313260948949",
+    "project_id": "civeye-app",
+    "storage_bucket": "civeye-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313260948949:android:bb1f6f97e6f6a3a753515c",
+        "android_client_info": {
+          "package_name": "com.example.civeye"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9SGny47blSbtxXYYXJNKl6GHTmTRd9ag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
